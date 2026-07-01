@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/telegram-notify.sh\" 2>/dev/null || true",
+            "timeout": 15,
+            "statusMessage": "Notifying Telegram..."
+          }
+        ]
+      }
+    ]
+  }
+}
